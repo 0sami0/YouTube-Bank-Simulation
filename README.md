@@ -1,6 +1,9 @@
 # UniAlgo - Bank Simulation Project
 
 This repository contains all the Python scripts used to generate the animations for the YouTube video: **"How 'Zero Fee' Banks Actually Make Money (A Python Simulation)"**.
+
+https://youtu.be/FTZp2_0h8CA
+
 ---
 
 ## About This Project
